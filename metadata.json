@@ -1,0 +1,8 @@
+{
+  "name": "Les Apache - Immersive Streetwear",
+  "description": "A high-end, immersive e-commerce experience featuring the Les Apache collection with 3D interactive elements.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
